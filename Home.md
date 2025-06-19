@@ -1,6 +1,6 @@
 <h1><a href="https://www.dailymotion.com/video/k1xAna0j3FgLntDhJlO" target="_blank" class="button-link">Music_Wars</a></h1>
 <p>
-<h2>Por: Saul Escola García - Asignatura: Visualización de Datos</h2>
+Por: Saul Escola García - Asignatura: Visualización de Datos
 
 <h2>1. Introducción: Preguntas y Objetivos</h2>
 <p>
