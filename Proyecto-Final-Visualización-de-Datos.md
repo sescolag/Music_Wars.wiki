@@ -211,5 +211,5 @@ Por: Saul Escola García - Asignatura: Visualización de Datos
     <li><a href="https://dai.ly/k2RQlZBQ1qmfQMDhKvK" target="_blank" class="button-link">Video Bar Chart Race (Dailymotion)</a></li>
     <li><a href="https://github.com/sescolag/Music_Wars/blob/main/Music_Wars_5_2.ipynb" target="_blank" class="button-link">Notebook Jupyter (.ipynb) con el Análisis</a></li>
     <li><a href="https://github.com/sescolag/Music_Wars" target="_blank" class="button-link">Repositorio</a></li>
+    <li><a href="https://livingcharts.com/" target="_blank" class="button-link">Herramienta de generación de Chart Race</a></li>
 </ul>
-
