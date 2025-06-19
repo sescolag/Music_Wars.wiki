@@ -209,6 +209,6 @@ Por: Saul Escola García - Asignatura: Visualización de Datos
 <p>Para una revisión más detallada del proceso y los datos:</p>
 <ul>
     <li><a href="https://www.dailymotion.com/video/k1xAna0j3FgLntDhJlO" target="_blank" class="button-link">Video Bar Chart Race (Dailymotion)</a></li>
-    <li><a href="Music_Wars_5_2.ipynb" target="_blank" class="button-link">Notebook Jupyter (.ipynb) con el Análisis</a></li>
+    <li><a href="https://github.com/sescolag/Music_Wars" target="_blank" class="button-link">Notebook Jupyter (.ipynb) con el Análisis</a></li>
 </ul>
 
